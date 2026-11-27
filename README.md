@@ -1,69 +1,42 @@
-# React + TypeScript + Vite
+# Medica+ — Frontend (ifcode-fe)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Interface web do **Medica+**, aplicação web responsiva para auxiliar a gestão e o monitoramento de medicamentos.
 
-Currently, two official plugins are available:
+## Sobre o evento
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Desenvolvido pela equipe **A Primeira de ADS** no **IFCode 2025** (12 e 13 de setembro de 2025), no IFSul Campus Sapucaia do Sul: uma maratona de 24h para criar soluções tecnológicas que facilitem a vida de pessoas da terceira idade. A equipe conquistou o **2º lugar entre 12 times**.
 
-## Expanding the ESLint configuration
+[Post sobre o evento](https://lnkd.in/p/dyszzht5)
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+Organização: Rodrigo Remor Oliveira, Alex Mulattieri Suarez Orozco e Mauricio da Silva Escobar.
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Repositórios
 
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
+- **Frontend** (este repositório)
+- **Backend**: [aprimeiradeads/ifcode-be](https://github.com/aprimeiradeads/ifcode-be)
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## Tecnologias
+
+React 19, TypeScript, Vite, Material UI, React Router, Axios e login com Google.
+
+## Estrutura
+
+```
+src/
+├── api/          # Chamadas ao backend, autenticação e rota privada
+├── components/   # Componentes reutilizáveis
+├── pages/        # Login, Home, Medicines, MedicineDetail
+└── types/        # Tipos da API
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## Desenvolvedores
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+- Diego Dexheimer Wiebbelling — [@DiegoDexheimer](https://github.com/DiegoDexheimer)
+- Eduardo Rigon — [@edukatiau](https://github.com/edukatiau)
+- João Pedro Marques — [@jpedro-m](https://github.com/jpedro-m)
+- Matheus Moraes — [@m-matheus](https://github.com/m-matheus)
+- Diogo Ramos – [@dr03ramos](https://github.com/dr03ramos)
 
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## Licença
+
+[MIT](LICENSE)
