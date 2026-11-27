@@ -1,4 +1,4 @@
-# Medica+ — Frontend (ifcode-fe)
+# Medica+ — Frontend
 
 Interface web do **Medica+**, aplicação web responsiva para auxiliar a gestão e o monitoramento de medicamentos.
 
